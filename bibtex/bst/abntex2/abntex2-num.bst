@@ -1256,7 +1256,7 @@ FUNCTION {format.names.for.label2} %abnt-alf only
        {s nameptr "{ll}" format.name$ #1 "{ll}" format.name$
         s nameptr "{ jj}" format.name$ *}
      if$
-     abnt.cite.style #0 = {"u" change.case$} 'skip$ if$ 't :=
+     abnt.cite.style #0 = {'skip $} 'skip$ if$ 't := %{"u" change.case$} 'skip$ if$ 't :=
       nameptr #1 >
         {namesleft #1 >
             { numnames abnt.etal.cite >
